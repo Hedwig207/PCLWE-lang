@@ -40,6 +40,27 @@
     "Downloading": "Ladataan kielipakettia {0}...",
     "DownloadFailed": "Kielipaketin {0} lataus epäonnistui: {1}",
     "DownloadFailedHint": "Kielipaketin {0} lataus epäonnistui",
-    "Switched": "Kieli vaihdettu: {0}"
+    "Switched": "Kieli vaihdettu: {0}",
+    "CheckUpdate": "Tarkista päivitykset",
+    "CheckingUpdate": "Tarkistetaan kielipakettien päivityksiä...",
+    "UpToDate": "Kaikki ladatut kielipaketit ovat ajan tasalla",
+    "UpdatingPack": "Päivitetään kielipakettia {0}...",
+    "UpdateDone": "Päivitettiin {0} kielipakettia",
+    "UpdateFailed": "Päivitettiin {0}, {1} epäonnistui: {2}",
+    "UpdateFailedHint": "Kielipakettien päivitys epäonnistui: {0}",
+    "UpdateCheckFailed": "Päivitysten tarkistus epäonnistui: {0}",
+    "UpdateCheckFailedHint": "Päivitysten tarkistus epäonnistui, tarkista verkko ja yritä uudelleen"
+  },
+  "Common": {
+    "Tip": "Ilmoitus",
+    "OK": "OK",
+    "Cancel": "Peruuta",
+    "Yes": "Kyllä",
+    "No": "Ei",
+    "Close": "Sulje",
+    "Retry": "Yritä uudelleen",
+    "Warning": "Varoitus",
+    "Error": "Virhe",
+    "Success": "Valmis"
   }
 }

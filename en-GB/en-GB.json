@@ -40,6 +40,27 @@
     "Downloading": "Downloading the {0} language pack...",
     "DownloadFailed": "Failed to download the {0} language pack: {1}",
     "DownloadFailedHint": "Failed to download the {0} language pack",
-    "Switched": "Language switched: {0}"
+    "Switched": "Language switched: {0}",
+    "CheckUpdate": "Check for updates",
+    "CheckingUpdate": "Checking for language pack updates...",
+    "UpToDate": "All downloaded language packs are up to date",
+    "UpdatingPack": "Updating the {0} language pack...",
+    "UpdateDone": "Updated {0} language pack(s)",
+    "UpdateFailed": "Updated {0} language pack(s), {1} failed: {2}",
+    "UpdateFailedHint": "{0} language pack(s) failed to update",
+    "UpdateCheckFailed": "Failed to check for language pack updates: {0}",
+    "UpdateCheckFailedHint": "Failed to check for updates, please check your network and retry"
+  },
+  "Common": {
+    "Tip": "Notice",
+    "OK": "OK",
+    "Cancel": "Cancel",
+    "Yes": "Yes",
+    "No": "No",
+    "Close": "Close",
+    "Retry": "Retry",
+    "Warning": "Warning",
+    "Error": "Error",
+    "Success": "Success"
   }
 }

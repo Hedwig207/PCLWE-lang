@@ -40,6 +40,27 @@
     "Downloading": "正在下載 {0} 語言包……",
     "DownloadFailed": "下載 {0} 語言包失敗：{1}",
     "DownloadFailedHint": "下載 {0} 語言包失敗",
-    "Switched": "已切換語言：{0}"
+    "Switched": "已切換語言：{0}",
+    "CheckUpdate": "檢查更新",
+    "CheckingUpdate": "正在檢查語言包更新……",
+    "UpToDate": "所有已下載的語言包均為最新版本",
+    "UpdatingPack": "正在更新 {0} 語言包……",
+    "UpdateDone": "已更新 {0} 個語言包",
+    "UpdateFailed": "已更新 {0} 個語言包，{1} 個更新失敗：{2}",
+    "UpdateFailedHint": "有 {0} 個語言包更新失敗",
+    "UpdateCheckFailed": "檢查語言包更新失敗：{0}",
+    "UpdateCheckFailedHint": "檢查更新失敗，請檢查網路後重試"
+  },
+  "Common": {
+    "Tip": "提示",
+    "OK": "確定",
+    "Cancel": "取消",
+    "Yes": "是",
+    "No": "否",
+    "Close": "關閉",
+    "Retry": "重試",
+    "Warning": "警告",
+    "Error": "錯誤",
+    "Success": "成功"
   }
 }

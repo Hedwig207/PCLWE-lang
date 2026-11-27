@@ -40,6 +40,27 @@
     "Downloading": "{0} の言語パックをダウンロードしています……",
     "DownloadFailed": "{0} の言語パックのダウンロードに失敗しました：{1}",
     "DownloadFailedHint": "{0} の言語パックのダウンロードに失敗しました",
-    "Switched": "言語を切り替えました：{0}"
+    "Switched": "言語を切り替えました：{0}",
+    "CheckUpdate": "アップデートを確認",
+    "CheckingUpdate": "言語パックの更新を確認しています...",
+    "UpToDate": "ダウンロード済みの言語パックはすべて最新です",
+    "UpdatingPack": "言語パック {0} を更新しています...",
+    "UpdateDone": "{0} 個の言語パックを更新しました",
+    "UpdateFailed": "{0} 個を更新しましたが、{1} 個が失敗しました: {2}",
+    "UpdateFailedHint": "{0} 個の言語パックの更新に失敗しました",
+    "UpdateCheckFailed": "アップデートの確認に失敗しました: {0}",
+    "UpdateCheckFailedHint": "アップデートの確認に失敗しました。ネットワークを確認して再試行してください"
+  },
+  "Common": {
+    "Tip": "お知らせ",
+    "OK": "OK",
+    "Cancel": "キャンセル",
+    "Yes": "はい",
+    "No": "いいえ",
+    "Close": "閉じる",
+    "Retry": "再試行",
+    "Warning": "警告",
+    "Error": "エラー",
+    "Success": "完了"
   }
 }

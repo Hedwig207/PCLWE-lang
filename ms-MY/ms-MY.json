@@ -40,6 +40,27 @@
     "Downloading": "Memuat turun pakej bahasa {0}...",
     "DownloadFailed": "Gagal memuat turun pakej bahasa {0}: {1}",
     "DownloadFailedHint": "Gagal memuat turun pakej bahasa {0}",
-    "Switched": "Bahasa ditukar: {0}"
+    "Switched": "Bahasa ditukar: {0}",
+    "CheckUpdate": "Semak kemas kini",
+    "CheckingUpdate": "Menyemak kemas kini pek bahasa...",
+    "UpToDate": "Semua pek bahasa yang dimuat turun adalah terkini",
+    "UpdatingPack": "Mengemas kini pek bahasa {0}...",
+    "UpdateDone": "{0} pek bahasa dikemas kini",
+    "UpdateFailed": "{0} dikemas kini, {1} gagal: {2}",
+    "UpdateFailedHint": "{0} pek bahasa gagal dikemas kini",
+    "UpdateCheckFailed": "Gagal menyemak kemas kini: {0}",
+    "UpdateCheckFailedHint": "Gagal menyemak kemas kini, semak rangkaian dan cuba lagi"
+  },
+  "Common": {
+    "Tip": "Pemberitahuan",
+    "OK": "OK",
+    "Cancel": "Batal",
+    "Yes": "Ya",
+    "No": "Tidak",
+    "Close": "Tutup",
+    "Retry": "Cuba lagi",
+    "Warning": "Amaran",
+    "Error": "Ralat",
+    "Success": "Berjaya"
   }
 }

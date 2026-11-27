@@ -40,6 +40,27 @@
     "Downloading": "Laster ned språkpakken {0}...",
     "DownloadFailed": "Kunne ikke laste ned språkpakken {0}: {1}",
     "DownloadFailedHint": "Kunne ikke laste ned språkpakken {0}",
-    "Switched": "Språk byttet: {0}"
+    "Switched": "Språk byttet: {0}",
+    "CheckUpdate": "Se etter oppdateringer",
+    "CheckingUpdate": "Ser etter oppdateringer av språkpakker...",
+    "UpToDate": "Alle nedlastede språkpakker er oppdatert",
+    "UpdatingPack": "Oppdaterer språkpakken {0}...",
+    "UpdateDone": "Oppdaterte {0} språkpakke(r)",
+    "UpdateFailed": "Oppdaterte {0}, {1} mislyktes: {2}",
+    "UpdateFailedHint": "Kunne ikke oppdatere {0} språkpakke(r)",
+    "UpdateCheckFailed": "Oppdateringssjekk mislyktes: {0}",
+    "UpdateCheckFailedHint": "Oppdateringssjekk mislyktes, sjekk nettverket og prøv igjen"
+  },
+  "Common": {
+    "Tip": "Melding",
+    "OK": "OK",
+    "Cancel": "Avbryt",
+    "Yes": "Ja",
+    "No": "Nei",
+    "Close": "Lukk",
+    "Retry": "Prøv igjen",
+    "Warning": "Advarsel",
+    "Error": "Feil",
+    "Success": "Fullført"
   }
 }

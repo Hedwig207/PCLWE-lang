@@ -40,6 +40,27 @@
     "Downloading": "Đang tải gói ngôn ngữ {0}...",
     "DownloadFailed": "Tải gói ngôn ngữ {0} thất bại: {1}",
     "DownloadFailedHint": "Tải gói ngôn ngữ {0} thất bại",
-    "Switched": "Đã đổi ngôn ngữ: {0}"
+    "Switched": "Đã đổi ngôn ngữ: {0}",
+    "CheckUpdate": "Kiểm tra cập nhật",
+    "CheckingUpdate": "Đang kiểm tra cập nhật gói ngôn ngữ...",
+    "UpToDate": "Tất cả gói ngôn ngữ đã tải đều là mới nhất",
+    "UpdatingPack": "Đang cập nhật gói ngôn ngữ {0}...",
+    "UpdateDone": "Đã cập nhật {0} gói ngôn ngữ",
+    "UpdateFailed": "Đã cập nhật {0}, {1} thất bại: {2}",
+    "UpdateFailedHint": "{0} gói ngôn ngữ cập nhật thất bại",
+    "UpdateCheckFailed": "Kiểm tra cập nhật thất bại: {0}",
+    "UpdateCheckFailedHint": "Kiểm tra cập nhật thất bại, hãy kiểm tra mạng và thử lại"
+  },
+  "Common": {
+    "Tip": "Thông báo",
+    "OK": "OK",
+    "Cancel": "Hủy",
+    "Yes": "Có",
+    "No": "Không",
+    "Close": "Đóng",
+    "Retry": "Thử lại",
+    "Warning": "Cảnh báo",
+    "Error": "Lỗi",
+    "Success": "Thành công"
   }
 }

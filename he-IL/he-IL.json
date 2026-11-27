@@ -40,6 +40,27 @@
     "Downloading": "מוריד את חבילת השפה {0}...",
     "DownloadFailed": "הורדת חבילת השפה {0} נכשלה: {1}",
     "DownloadFailedHint": "הורדת חבילת השפה {0} נכשלה",
-    "Switched": "השפה הוחלפה: {0}"
+    "Switched": "השפה הוחלפה: {0}",
+    "CheckUpdate": "בדיקת עדכונים",
+    "CheckingUpdate": "בודק עדכונים לחבילות השפה...",
+    "UpToDate": "כל חבילות השפה שהורדו מעודכנות",
+    "UpdatingPack": "מעדכן את חבילת השפה {0}...",
+    "UpdateDone": "עודכנו {0} חבילות שפה",
+    "UpdateFailed": "עודכנו {0}, נכשלו {1}: {2}",
+    "UpdateFailedHint": "עדכון {0} חבילות שפה נכשל",
+    "UpdateCheckFailed": "בדיקת העדכונים נכשלה: {0}",
+    "UpdateCheckFailedHint": "בדיקת העדכונים נכשלה, בדוק את החיבור ונסה שוב"
+  },
+  "Common": {
+    "Tip": "התראה",
+    "OK": "אישור",
+    "Cancel": "ביטול",
+    "Yes": "כן",
+    "No": "לא",
+    "Close": "סגור",
+    "Retry": "נסה שוב",
+    "Warning": "אזהרה",
+    "Error": "שגיאה",
+    "Success": "הצלחה"
   }
 }

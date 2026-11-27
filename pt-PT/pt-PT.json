@@ -40,6 +40,27 @@
     "Downloading": "A transferir o pacote de idioma {0}...",
     "DownloadFailed": "Falha ao transferir o pacote de idioma {0}: {1}",
     "DownloadFailedHint": "Falha ao transferir o pacote de idioma {0}",
-    "Switched": "Idioma alterado: {0}"
+    "Switched": "Idioma alterado: {0}",
+    "CheckUpdate": "Verificar atualizações",
+    "CheckingUpdate": "A verificar atualizações dos pacotes de idioma...",
+    "UpToDate": "Todos os pacotes de idioma transferidos estão atualizados",
+    "UpdatingPack": "A atualizar o pacote de idioma {0}...",
+    "UpdateDone": "{0} pacote(s) de idioma atualizado(s)",
+    "UpdateFailed": "{0} pacote(s) atualizado(s), {1} falhado(s): {2}",
+    "UpdateFailedHint": "Falha ao atualizar {0} pacote(s) de idioma",
+    "UpdateCheckFailed": "Falha ao verificar atualizações: {0}",
+    "UpdateCheckFailedHint": "Falha ao verificar atualizações, verifique a rede e tente novamente"
+  },
+  "Common": {
+    "Tip": "Aviso",
+    "OK": "OK",
+    "Cancel": "Cancelar",
+    "Yes": "Sim",
+    "No": "Não",
+    "Close": "Fechar",
+    "Retry": "Tentar novamente",
+    "Warning": "Aviso",
+    "Error": "Erro",
+    "Success": "Sucesso"
   }
 }

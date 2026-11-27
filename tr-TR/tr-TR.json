@@ -40,6 +40,27 @@
     "Downloading": "{0} dil paketi indiriliyor...",
     "DownloadFailed": "{0} dil paketi indirilemedi: {1}",
     "DownloadFailedHint": "{0} dil paketi indirilemedi",
-    "Switched": "Dil değiştirildi: {0}"
+    "Switched": "Dil değiştirildi: {0}",
+    "CheckUpdate": "Güncellemeleri denetle",
+    "CheckingUpdate": "Dil paketi güncellemeleri denetleniyor...",
+    "UpToDate": "İndirilen tüm dil paketleri güncel",
+    "UpdatingPack": "{0} dil paketi güncelleniyor...",
+    "UpdateDone": "{0} dil paketi güncellendi",
+    "UpdateFailed": "{0} güncellendi, {1} başarısız: {2}",
+    "UpdateFailedHint": "{0} dil paketi güncellenemedi",
+    "UpdateCheckFailed": "Güncelleme denetimi başarısız: {0}",
+    "UpdateCheckFailedHint": "Güncelleme denetimi başarısız, ağı kontrol edip yeniden deneyin"
+  },
+  "Common": {
+    "Tip": "Bildirim",
+    "OK": "Tamam",
+    "Cancel": "İptal",
+    "Yes": "Evet",
+    "No": "Hayır",
+    "Close": "Kapat",
+    "Retry": "Yeniden dene",
+    "Warning": "Uyarı",
+    "Error": "Hata",
+    "Success": "Başarılı"
   }
 }

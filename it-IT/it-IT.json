@@ -40,6 +40,27 @@
     "Downloading": "Download del pacchetto lingua {0} in corso...",
     "DownloadFailed": "Download del pacchetto lingua {0} non riuscito: {1}",
     "DownloadFailedHint": "Download del pacchetto lingua {0} non riuscito",
-    "Switched": "Lingua cambiata: {0}"
+    "Switched": "Lingua cambiata: {0}",
+    "CheckUpdate": "Cerca aggiornamenti",
+    "CheckingUpdate": "Ricerca degli aggiornamenti dei pacchetti lingua...",
+    "UpToDate": "Tutti i pacchetti lingua scaricati sono aggiornati",
+    "UpdatingPack": "Aggiornamento del pacchetto lingua {0}...",
+    "UpdateDone": "Aggiornati {0} pacchetti lingua",
+    "UpdateFailed": "Aggiornati {0} pacchetti lingua, {1} non riusciti: {2}",
+    "UpdateFailedHint": "Impossibile aggiornare {0} pacchetti lingua",
+    "UpdateCheckFailed": "Ricerca degli aggiornamenti non riuscita: {0}",
+    "UpdateCheckFailedHint": "Ricerca degli aggiornamenti non riuscita, controlla la rete e riprova"
+  },
+  "Common": {
+    "Tip": "Avviso",
+    "OK": "OK",
+    "Cancel": "Annulla",
+    "Yes": "Sì",
+    "No": "No",
+    "Close": "Chiudi",
+    "Retry": "Riprova",
+    "Warning": "Avviso",
+    "Error": "Errore",
+    "Success": "Operazione riuscita"
   }
 }

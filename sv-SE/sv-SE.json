@@ -40,6 +40,27 @@
     "Downloading": "Laddar ner språkpaketet {0}...",
     "DownloadFailed": "Det gick inte att ladda ner språkpaketet {0}: {1}",
     "DownloadFailedHint": "Det gick inte att ladda ner språkpaketet {0}",
-    "Switched": "Språk bytt: {0}"
+    "Switched": "Språk bytt: {0}",
+    "CheckUpdate": "Sök efter uppdateringar",
+    "CheckingUpdate": "Söker efter uppdateringar av språkpaket...",
+    "UpToDate": "Alla nedladdade språkpaket är uppdaterade",
+    "UpdatingPack": "Uppdaterar språkpaketet {0}...",
+    "UpdateDone": "Uppdaterade {0} språkpaket",
+    "UpdateFailed": "Uppdaterade {0}, {1} misslyckades: {2}",
+    "UpdateFailedHint": "Kunde inte uppdatera {0} språkpaket",
+    "UpdateCheckFailed": "Uppdateringskontroll misslyckades: {0}",
+    "UpdateCheckFailedHint": "Uppdateringskontroll misslyckades, kontrollera nätverket och försök igen"
+  },
+  "Common": {
+    "Tip": "Meddelande",
+    "OK": "OK",
+    "Cancel": "Avbryt",
+    "Yes": "Ja",
+    "No": "Nej",
+    "Close": "Stäng",
+    "Retry": "Försök igen",
+    "Warning": "Varning",
+    "Error": "Fel",
+    "Success": "Klart"
   }
 }

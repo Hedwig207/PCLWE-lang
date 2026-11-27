@@ -40,6 +40,27 @@
     "Downloading": "Sprachpaket {0} wird heruntergeladen...",
     "DownloadFailed": "Sprachpaket {0} konnte nicht heruntergeladen werden: {1}",
     "DownloadFailedHint": "Sprachpaket {0} konnte nicht heruntergeladen werden",
-    "Switched": "Sprache gewechselt: {0}"
+    "Switched": "Sprache gewechselt: {0}",
+    "CheckUpdate": "Nach Updates suchen",
+    "CheckingUpdate": "Sprachpakete werden auf Aktualisierungen geprüft...",
+    "UpToDate": "Alle heruntergeladenen Sprachpakete sind aktuell",
+    "UpdatingPack": "Sprachpaket {0} wird aktualisiert...",
+    "UpdateDone": "{0} Sprachpaket(e) aktualisiert",
+    "UpdateFailed": "{0} Sprachpaket(e) aktualisiert, {1} fehlgeschlagen: {2}",
+    "UpdateFailedHint": "{0} Sprachpaket(e) konnten nicht aktualisiert werden",
+    "UpdateCheckFailed": "Prüfung auf Sprachpaket-Aktualisierungen fehlgeschlagen: {0}",
+    "UpdateCheckFailedHint": "Updateprüfung fehlgeschlagen, bitte Netzwerk prüfen und erneut versuchen"
+  },
+  "Common": {
+    "Tip": "Hinweis",
+    "OK": "OK",
+    "Cancel": "Abbrechen",
+    "Yes": "Ja",
+    "No": "Nein",
+    "Close": "Schließen",
+    "Retry": "Wiederholen",
+    "Warning": "Warnung",
+    "Error": "Fehler",
+    "Success": "Erfolg"
   }
 }

@@ -40,6 +40,27 @@
     "Downloading": "Stahování jazykového balíčku {0}...",
     "DownloadFailed": "Jazykový balíček {0} se nepodařilo stáhnout: {1}",
     "DownloadFailedHint": "Jazykový balíček {0} se nepodařilo stáhnout",
-    "Switched": "Jazyk změněn: {0}"
+    "Switched": "Jazyk změněn: {0}",
+    "CheckUpdate": "Zkontrolovat aktualizace",
+    "CheckingUpdate": "Kontrola aktualizací jazykových balíčků...",
+    "UpToDate": "Všechny stažené jazykové balíčky jsou aktuální",
+    "UpdatingPack": "Aktualizace jazykového balíčku {0}...",
+    "UpdateDone": "Aktualizováno jazykových balíčků: {0}",
+    "UpdateFailed": "Aktualizováno: {0}, selhalo: {1} ({2})",
+    "UpdateFailedHint": "Nepodařilo se aktualizovat jazykové balíčky: {0}",
+    "UpdateCheckFailed": "Kontrolu aktualizací se nepodařilo provést: {0}",
+    "UpdateCheckFailedHint": "Kontrolu aktualizací se nepodařilo provést, zkontrolujte síť a zkuste to znovu"
+  },
+  "Common": {
+    "Tip": "Upozornění",
+    "OK": "OK",
+    "Cancel": "Zrušit",
+    "Yes": "Ano",
+    "No": "Ne",
+    "Close": "Zavřít",
+    "Retry": "Zkusit znovu",
+    "Warning": "Varování",
+    "Error": "Chyba",
+    "Success": "Hotovo"
   }
 }

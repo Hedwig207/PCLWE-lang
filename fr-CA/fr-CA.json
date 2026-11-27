@@ -40,6 +40,27 @@
     "Downloading": "Téléchargement du pack de langue {0}...",
     "DownloadFailed": "Échec du téléchargement du pack de langue {0} : {1}",
     "DownloadFailedHint": "Échec du téléchargement du pack de langue {0}",
-    "Switched": "Langue changée : {0}"
+    "Switched": "Langue changée : {0}",
+    "CheckUpdate": "Rechercher des mises à jour",
+    "CheckingUpdate": "Recherche des mises à jour des packs de langue...",
+    "UpToDate": "Tous les packs de langue téléchargés sont à jour",
+    "UpdatingPack": "Mise à jour du pack de langue {0}...",
+    "UpdateDone": "{0} pack(s) de langue mis à jour",
+    "UpdateFailed": "{0} pack(s) mis à jour, {1} échec(s) : {2}",
+    "UpdateFailedHint": "{0} pack(s) de langue n'ont pas pu être mis à jour",
+    "UpdateCheckFailed": "Échec de la recherche de mises à jour : {0}",
+    "UpdateCheckFailedHint": "Échec de la recherche de mises à jour, vérifiez le réseau et réessayez"
+  },
+  "Common": {
+    "Tip": "Remarque",
+    "OK": "OK",
+    "Cancel": "Annuler",
+    "Yes": "Oui",
+    "No": "Non",
+    "Close": "Fermer",
+    "Retry": "Réessayer",
+    "Warning": "Avertissement",
+    "Error": "Erreur",
+    "Success": "Succès"
   }
 }

@@ -40,6 +40,27 @@
     "Downloading": "Taalpakket {0} wordt gedownload...",
     "DownloadFailed": "Taalpakket {0} downloaden mislukt: {1}",
     "DownloadFailedHint": "Taalpakket {0} downloaden mislukt",
-    "Switched": "Taal gewijzigd: {0}"
+    "Switched": "Taal gewijzigd: {0}",
+    "CheckUpdate": "Controleren op updates",
+    "CheckingUpdate": "Controleren op updates van taalpakketten...",
+    "UpToDate": "Alle gedownloade taalpakketten zijn up-to-date",
+    "UpdatingPack": "Taalpakket {0} wordt bijgewerkt...",
+    "UpdateDone": "{0} taalpakket(ten) bijgewerkt",
+    "UpdateFailed": "{0} bijgewerkt, {1} mislukt: {2}",
+    "UpdateFailedHint": "{0} taalpakket(ten) konden niet worden bijgewerkt",
+    "UpdateCheckFailed": "Controleren op updates mislukt: {0}",
+    "UpdateCheckFailedHint": "Controleren op updates mislukt, controleer het netwerk en probeer opnieuw"
+  },
+  "Common": {
+    "Tip": "Melding",
+    "OK": "OK",
+    "Cancel": "Annuleren",
+    "Yes": "Ja",
+    "No": "Nee",
+    "Close": "Sluiten",
+    "Retry": "Opnieuw",
+    "Warning": "Waarschuwing",
+    "Error": "Fout",
+    "Success": "Gelukt"
   }
 }

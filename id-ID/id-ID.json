@@ -40,6 +40,27 @@
     "Downloading": "Mengunduh paket bahasa {0}...",
     "DownloadFailed": "Gagal mengunduh paket bahasa {0}: {1}",
     "DownloadFailedHint": "Gagal mengunduh paket bahasa {0}",
-    "Switched": "Bahasa dialihkan: {0}"
+    "Switched": "Bahasa dialihkan: {0}",
+    "CheckUpdate": "Periksa pembaruan",
+    "CheckingUpdate": "Memeriksa pembaruan paket bahasa...",
+    "UpToDate": "Semua paket bahasa yang diunduh sudah terbaru",
+    "UpdatingPack": "Memperbarui paket bahasa {0}...",
+    "UpdateDone": "{0} paket bahasa diperbarui",
+    "UpdateFailed": "{0} diperbarui, {1} gagal: {2}",
+    "UpdateFailedHint": "{0} paket bahasa gagal diperbarui",
+    "UpdateCheckFailed": "Gagal memeriksa pembaruan: {0}",
+    "UpdateCheckFailedHint": "Gagal memeriksa pembaruan, periksa jaringan lalu coba lagi"
+  },
+  "Common": {
+    "Tip": "Pemberitahuan",
+    "OK": "OK",
+    "Cancel": "Batal",
+    "Yes": "Ya",
+    "No": "Tidak",
+    "Close": "Tutup",
+    "Retry": "Coba lagi",
+    "Warning": "Peringatan",
+    "Error": "Kesalahan",
+    "Success": "Berhasil"
   }
 }

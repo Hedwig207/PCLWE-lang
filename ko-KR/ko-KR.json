@@ -40,6 +40,27 @@
     "Downloading": "{0} 언어 팩을 다운로드하는 중……",
     "DownloadFailed": "{0} 언어 팩 다운로드 실패: {1}",
     "DownloadFailedHint": "{0} 언어 팩 다운로드 실패",
-    "Switched": "언어를 전환했습니다: {0}"
+    "Switched": "언어를 전환했습니다: {0}",
+    "CheckUpdate": "업데이트 확인",
+    "CheckingUpdate": "언어 팩 업데이트를 확인하는 중...",
+    "UpToDate": "다운로드한 모든 언어 팩이 최신 상태입니다",
+    "UpdatingPack": "언어 팩 {0} 업데이트 중...",
+    "UpdateDone": "언어 팩 {0}개를 업데이트했습니다",
+    "UpdateFailed": "{0}개 업데이트 완료, {1}개 실패: {2}",
+    "UpdateFailedHint": "언어 팩 {0}개 업데이트에 실패했습니다",
+    "UpdateCheckFailed": "업데이트 확인 실패: {0}",
+    "UpdateCheckFailedHint": "업데이트 확인에 실패했습니다. 네트워크를 확인한 후 다시 시도하세요"
+  },
+  "Common": {
+    "Tip": "알림",
+    "OK": "확인",
+    "Cancel": "취소",
+    "Yes": "예",
+    "No": "아니요",
+    "Close": "닫기",
+    "Retry": "다시 시도",
+    "Warning": "경고",
+    "Error": "오류",
+    "Success": "완료"
   }
 }
