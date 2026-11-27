@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "下载",
+    "Link": "联机",
+    "Setup": "设置",
+    "Other": "更多"
+  },
+  "Other": {
+    "Language": "语言",
+    "Help": "帮助",
+    "About": "关于与鸣谢",
+    "Test": "百宝箱",
+    "BugReport": "Bug 反馈",
+    "Vote": "新功能投票",
+    "Jukebox": "唱片编辑",
+    "Memorial": "纪念碑",
+    "MemoryWall": "记忆长廊"
+  },
+  "Language": {
+    "Title": "语言",
+    "List": "可选语言",
+    "Intro": "选择启动器使用的语言。",
+    "IntroDetail": "语言包来自 GitHub 仓库，首次使用某种语言时需要先联网下载。\n是否启用多语言系统由 setup.ini 中的 LangEnabled 一项决定。",
+    "FollowSystem": "跟随系统",
+    "Refresh": "刷新语言包",
+    "Current": "当前语言",
+    "FollowSystemName": "简体中文（跟随系统）",
+    "InUse": "正在使用",
+    "Downloaded": "已下载",
+    "Missing": "仓库中暂无该语言",
+    "NotDownloaded": "未下载，点击下载",
+    "StatusLocal": "共 {0} 种语言，已下载 {1} 种。点击任意语言即可切换，未下载的会先自动下载。",
+    "StatusRemote": "仓库中共有 {0} 种语言，本地已下载 {1} 种。点击任意语言即可切换，未下载的会先自动下载。",
+    "Fetching": "正在从 GitHub 获取语言列表……",
+    "FetchFailed": "获取语言列表失败：{0}",
+    "FetchFailedHint": "获取语言列表失败，请检查网络后重试",
+    "Fetched": "已从仓库获取到 {0} 种语言",
+    "AlreadyDefault": "当前已经是跟随系统",
+    "SwitchedDefault": "已切换为跟随系统（简体中文）",
+    "Downloading": "正在下载 {0} 语言包……",
+    "DownloadFailed": "下载 {0} 语言包失败：{1}",
+    "DownloadFailedHint": "下载 {0} 语言包失败",
+    "Switched": "已切换语言：{0}"
+  }
+}
