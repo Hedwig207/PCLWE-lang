@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Télécharger",
+    "Link": "Multijoueur",
+    "Setup": "Paramètres",
+    "Other": "Plus"
+  },
+  "Other": {
+    "Language": "Langue",
+    "Help": "Aide",
+    "About": "À propos et crédits",
+    "Test": "Boîte à outils",
+    "BugReport": "Signaler un bug",
+    "Vote": "Vote de fonctionnalités",
+    "Jukebox": "Éditeur de jukebox",
+    "Memorial": "Mémorial",
+    "MemoryWall": "Mur des souvenirs"
+  },
+  "Language": {
+    "Title": "Langue",
+    "List": "Langues disponibles",
+    "Intro": "Choisissez la langue utilisée par le launcher.",
+    "IntroDetail": "Les packs de langue sont hébergés dans un dépôt GitHub et doivent être téléchargés lors de la première utilisation.\nL'activation du système multilingue est contrôlée par l'entrée LangEnabled de setup.ini.",
+    "FollowSystem": "Suivre le système",
+    "Refresh": "Actualiser les packs",
+    "Current": "Langue actuelle",
+    "FollowSystemName": "Chinois simplifié (suivre le système)",
+    "InUse": "En cours d'utilisation",
+    "Downloaded": "Téléchargé",
+    "Missing": "Indisponible dans le dépôt",
+    "NotDownloaded": "Non téléchargé, cliquez pour télécharger",
+    "StatusLocal": "{0} langues disponibles, {1} téléchargées. Cliquez sur une langue pour changer ; les packs manquants seront téléchargés automatiquement.",
+    "StatusRemote": "{0} langues dans le dépôt, {1} téléchargées localement. Cliquez sur une langue pour changer ; les packs manquants seront téléchargés automatiquement.",
+    "Fetching": "Récupération de la liste des langues depuis GitHub...",
+    "FetchFailed": "Échec de la récupération de la liste des langues : {0}",
+    "FetchFailedHint": "Échec de la récupération de la liste des langues, vérifiez votre réseau et réessayez",
+    "Fetched": "{0} langues récupérées depuis le dépôt",
+    "AlreadyDefault": "Vous suivez déjà le système",
+    "SwitchedDefault": "Passage au suivi du système (chinois simplifié)",
+    "Downloading": "Téléchargement du pack de langue {0}...",
+    "DownloadFailed": "Échec du téléchargement du pack de langue {0} : {1}",
+    "DownloadFailedHint": "Échec du téléchargement du pack de langue {0}",
+    "Switched": "Langue changée : {0}"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Stáhnout",
+    "Link": "Pro více hráčů",
+    "Setup": "Nastavení",
+    "Other": "Další"
+  },
+  "Other": {
+    "Language": "Jazyk",
+    "Help": "Nápověda",
+    "About": "O aplikaci a poděkování",
+    "Test": "Sada nástrojů",
+    "BugReport": "Nahlásit chybu",
+    "Vote": "Hlasování o funkcích",
+    "Jukebox": "Editor jukeboxu",
+    "Memorial": "Památník",
+    "MemoryWall": "Zeď vzpomínek"
+  },
+  "Language": {
+    "Title": "Jazyk",
+    "List": "Dostupné jazyky",
+    "Intro": "Zvolte jazyk, který spouštěč používá.",
+    "IntroDetail": "Jazykové balíčky jsou hostovány v repozitáři GitHub a při prvním použití je nutné je stáhnout.\nZda je systém více jazyků zapnutý, určuje položka LangEnabled v setup.ini.",
+    "FollowSystem": "Podle systému",
+    "Refresh": "Obnovit balíčky",
+    "Current": "Aktuální jazyk",
+    "FollowSystemName": "Zjednodušená čínština (podle systému)",
+    "InUse": "Používá se",
+    "Downloaded": "Staženo",
+    "Missing": "Není v repozitáři",
+    "NotDownloaded": "Nestaženo, klikněte pro stažení",
+    "StatusLocal": "K dispozici je {0} jazyků, staženo {1}. Kliknutím na libovolný jazyk přepnete; chybějící balíčky se stáhnou automaticky.",
+    "StatusRemote": "V repozitáři je {0} jazyků, místně staženo {1}. Kliknutím na libovolný jazyk přepnete; chybějící balíčky se stáhnou automaticky.",
+    "Fetching": "Načítání seznamu jazyků z GitHubu...",
+    "FetchFailed": "Seznam jazyků se nepodařilo načíst: {0}",
+    "FetchFailedHint": "Seznam jazyků se nepodařilo načíst, zkontrolujte síť a zkuste to znovu",
+    "Fetched": "Z repozitáře načteno {0} jazyků",
+    "AlreadyDefault": "Již používáte systémový jazyk",
+    "SwitchedDefault": "Přepnuto na podle systému (zjednodušená čínština)",
+    "Downloading": "Stahování jazykového balíčku {0}...",
+    "DownloadFailed": "Jazykový balíček {0} se nepodařilo stáhnout: {1}",
+    "DownloadFailedHint": "Jazykový balíček {0} se nepodařilo stáhnout",
+    "Switched": "Jazyk změněn: {0}"
+  }
+}

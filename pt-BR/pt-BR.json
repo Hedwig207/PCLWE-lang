@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Baixar",
+    "Link": "Multijogador",
+    "Setup": "Configurações",
+    "Other": "Mais"
+  },
+  "Other": {
+    "Language": "Idioma",
+    "Help": "Ajuda",
+    "About": "Sobre e créditos",
+    "Test": "Caixa de ferramentas",
+    "BugReport": "Reportar bug",
+    "Vote": "Votar em recursos",
+    "Jukebox": "Editor de jukebox",
+    "Memorial": "Memorial",
+    "MemoryWall": "Mural de memórias"
+  },
+  "Language": {
+    "Title": "Idioma",
+    "List": "Idiomas disponíveis",
+    "Intro": "Escolha o idioma usado pelo launcher.",
+    "IntroDetail": "Os pacotes de idioma ficam em um repositório do GitHub e precisam ser baixados no primeiro uso.\nA ativação do sistema multilíngue é controlada pela entrada LangEnabled no setup.ini.",
+    "FollowSystem": "Seguir o sistema",
+    "Refresh": "Atualizar pacotes",
+    "Current": "Idioma atual",
+    "FollowSystemName": "Chinês simplificado (seguir o sistema)",
+    "InUse": "Em uso",
+    "Downloaded": "Baixado",
+    "Missing": "Indisponível no repositório",
+    "NotDownloaded": "Não baixado, clique para baixar",
+    "StatusLocal": "{0} idiomas disponíveis, {1} baixados. Clique em qualquer idioma para trocar; os que faltarem serão baixados automaticamente.",
+    "StatusRemote": "{0} idiomas no repositório, {1} baixados localmente. Clique em qualquer idioma para trocar; os que faltarem serão baixados automaticamente.",
+    "Fetching": "Obtendo a lista de idiomas do GitHub...",
+    "FetchFailed": "Falha ao obter a lista de idiomas: {0}",
+    "FetchFailedHint": "Falha ao obter a lista de idiomas, verifique sua rede e tente novamente",
+    "Fetched": "{0} idiomas obtidos do repositório",
+    "AlreadyDefault": "Você já está seguindo o sistema",
+    "SwitchedDefault": "Alterado para seguir o sistema (chinês simplificado)",
+    "Downloading": "Baixando o pacote de idioma {0}...",
+    "DownloadFailed": "Falha ao baixar o pacote de idioma {0}: {1}",
+    "DownloadFailedHint": "Falha ao baixar o pacote de idioma {0}",
+    "Switched": "Idioma alterado: {0}"
+  }
+}

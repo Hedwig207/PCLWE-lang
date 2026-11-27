@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Scarica",
+    "Link": "Multigiocatore",
+    "Setup": "Impostazioni",
+    "Other": "Altro"
+  },
+  "Other": {
+    "Language": "Lingua",
+    "Help": "Aiuto",
+    "About": "Informazioni e ringraziamenti",
+    "Test": "Cassetta degli attrezzi",
+    "BugReport": "Segnala un bug",
+    "Vote": "Vota le funzionalità",
+    "Jukebox": "Editor di jukebox",
+    "Memorial": "Memoriale",
+    "MemoryWall": "Muro dei ricordi"
+  },
+  "Language": {
+    "Title": "Lingua",
+    "List": "Lingue disponibili",
+    "Intro": "Scegli la lingua usata dal launcher.",
+    "IntroDetail": "I pacchetti lingua sono ospitati in un repository GitHub e devono essere scaricati al primo utilizzo.\nL'attivazione del sistema multilingue è controllata dalla voce LangEnabled in setup.ini.",
+    "FollowSystem": "Segui il sistema",
+    "Refresh": "Aggiorna i pacchetti",
+    "Current": "Lingua attuale",
+    "FollowSystemName": "Cinese semplificato (segui il sistema)",
+    "InUse": "In uso",
+    "Downloaded": "Scaricato",
+    "Missing": "Non disponibile nel repository",
+    "NotDownloaded": "Non scaricato, fai clic per scaricare",
+    "StatusLocal": "{0} lingue disponibili, {1} scaricate. Fai clic su una lingua per cambiarla; i pacchetti mancanti verranno scaricati automaticamente.",
+    "StatusRemote": "{0} lingue nel repository, {1} scaricate localmente. Fai clic su una lingua per cambiarla; i pacchetti mancanti verranno scaricati automaticamente.",
+    "Fetching": "Recupero dell'elenco delle lingue da GitHub...",
+    "FetchFailed": "Impossibile recuperare l'elenco delle lingue: {0}",
+    "FetchFailedHint": "Impossibile recuperare l'elenco delle lingue, controlla la rete e riprova",
+    "Fetched": "Recuperate {0} lingue dal repository",
+    "AlreadyDefault": "Stai già seguendo il sistema",
+    "SwitchedDefault": "Passato a segui il sistema (cinese semplificato)",
+    "Downloading": "Download del pacchetto lingua {0} in corso...",
+    "DownloadFailed": "Download del pacchetto lingua {0} non riuscito: {1}",
+    "DownloadFailedHint": "Download del pacchetto lingua {0} non riuscito",
+    "Switched": "Lingua cambiata: {0}"
+  }
+}

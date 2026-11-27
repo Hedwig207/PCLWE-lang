@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Last ned",
+    "Link": "Flerspiller",
+    "Setup": "Innstillinger",
+    "Other": "Mer"
+  },
+  "Other": {
+    "Language": "Språk",
+    "Help": "Hjelp",
+    "About": "Om og takk",
+    "Test": "Verktøykasse",
+    "BugReport": "Rapporter feil",
+    "Vote": "Stem på funksjoner",
+    "Jukebox": "Jukebox-redigering",
+    "Memorial": "Minnesmerke",
+    "MemoryWall": "Minnenes vegg"
+  },
+  "Language": {
+    "Title": "Språk",
+    "List": "Tilgjengelige språk",
+    "Intro": "Velg språket startprogrammet skal bruke.",
+    "IntroDetail": "Språkpakker ligger i et GitHub-repositorium og må lastes ned første gang de brukes.\nOm flerspråkssystemet er aktivert styres av oppføringen LangEnabled i setup.ini.",
+    "FollowSystem": "Følg systemet",
+    "Refresh": "Oppdater pakker",
+    "Current": "Gjeldende språk",
+    "FollowSystemName": "Forenklet kinesisk (følg systemet)",
+    "InUse": "I bruk",
+    "Downloaded": "Lastet ned",
+    "Missing": "Ikke i repositoriet",
+    "NotDownloaded": "Ikke lastet ned, klikk for å laste ned",
+    "StatusLocal": "{0} språk tilgjengelig, {1} lastet ned. Klikk på et språk for å bytte; manglende pakker lastes ned automatisk.",
+    "StatusRemote": "{0} språk i repositoriet, {1} lastet ned lokalt. Klikk på et språk for å bytte; manglende pakker lastes ned automatisk.",
+    "Fetching": "Henter språklisten fra GitHub...",
+    "FetchFailed": "Kunne ikke hente språklisten: {0}",
+    "FetchFailedHint": "Kunne ikke hente språklisten, sjekk nettverket og prøv igjen",
+    "Fetched": "Hentet {0} språk fra repositoriet",
+    "AlreadyDefault": "Du følger allerede systemet",
+    "SwitchedDefault": "Byttet til følg systemet (forenklet kinesisk)",
+    "Downloading": "Laster ned språkpakken {0}...",
+    "DownloadFailed": "Kunne ikke laste ned språkpakken {0}: {1}",
+    "DownloadFailedHint": "Kunne ikke laste ned språkpakken {0}",
+    "Switched": "Språk byttet: {0}"
+  }
+}

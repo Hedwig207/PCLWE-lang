@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "İndir",
+    "Link": "Çok Oyunculu",
+    "Setup": "Ayarlar",
+    "Other": "Diğer"
+  },
+  "Other": {
+    "Language": "Dil",
+    "Help": "Yardım",
+    "About": "Hakkında ve Katkıda Bulunanlar",
+    "Test": "Araç Kutusu",
+    "BugReport": "Hata Bildir",
+    "Vote": "Yeni Özellik Oylaması",
+    "Jukebox": "Jukebox Düzenleyici",
+    "Memorial": "Anıt",
+    "MemoryWall": "Anı Duvarı"
+  },
+  "Language": {
+    "Title": "Dil",
+    "List": "Kullanılabilir Diller",
+    "Intro": "Başlatıcının kullanacağı dili seçin.",
+    "IntroDetail": "Dil paketleri bir GitHub deposunda barındırılır ve ilk kullanımda indirilmelidir.\nÇok dilli sistemin etkin olup olmadığı setup.ini içindeki LangEnabled girdisiyle belirlenir.",
+    "FollowSystem": "Sistemi Takip Et",
+    "Refresh": "Paketleri Yenile",
+    "Current": "Geçerli Dil",
+    "FollowSystemName": "Basitleştirilmiş Çince (Sistemi Takip Et)",
+    "InUse": "Kullanımda",
+    "Downloaded": "İndirildi",
+    "Missing": "Depoda Yok",
+    "NotDownloaded": "İndirilmedi, indirmek için tıklayın",
+    "StatusLocal": "{0} dil mevcut, {1} tanesi indirildi. Geçiş yapmak için herhangi bir dile tıklayın; eksik paketler otomatik indirilir.",
+    "StatusRemote": "Depoda {0} dil var, yerel olarak {1} tanesi indirildi. Geçiş yapmak için herhangi bir dile tıklayın; eksik paketler otomatik indirilir.",
+    "Fetching": "GitHub'dan dil listesi alınıyor...",
+    "FetchFailed": "Dil listesi alınamadı: {0}",
+    "FetchFailedHint": "Dil listesi alınamadı, ağınızı kontrol edip tekrar deneyin",
+    "Fetched": "Depodan {0} dil alındı",
+    "AlreadyDefault": "Zaten sistemi takip ediyorsunuz",
+    "SwitchedDefault": "Sistemi Takip Et (Basitleştirilmiş Çince) seçildi",
+    "Downloading": "{0} dil paketi indiriliyor...",
+    "DownloadFailed": "{0} dil paketi indirilemedi: {1}",
+    "DownloadFailedHint": "{0} dil paketi indirilemedi",
+    "Switched": "Dil değiştirildi: {0}"
+  }
+}

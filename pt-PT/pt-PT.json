@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Transferir",
+    "Link": "Multijogador",
+    "Setup": "Definições",
+    "Other": "Mais"
+  },
+  "Other": {
+    "Language": "Idioma",
+    "Help": "Ajuda",
+    "About": "Acerca e créditos",
+    "Test": "Caixa de ferramentas",
+    "BugReport": "Reportar erro",
+    "Vote": "Votar em funcionalidades",
+    "Jukebox": "Editor de jukebox",
+    "Memorial": "Memorial",
+    "MemoryWall": "Mural de memórias"
+  },
+  "Language": {
+    "Title": "Idioma",
+    "List": "Idiomas disponíveis",
+    "Intro": "Escolha o idioma utilizado pelo launcher.",
+    "IntroDetail": "Os pacotes de idioma estão alojados num repositório do GitHub e têm de ser transferidos na primeira utilização.\nA ativação do sistema multilingue é controlada pela entrada LangEnabled no setup.ini.",
+    "FollowSystem": "Seguir o sistema",
+    "Refresh": "Atualizar pacotes",
+    "Current": "Idioma atual",
+    "FollowSystemName": "Chinês simplificado (seguir o sistema)",
+    "InUse": "Em utilização",
+    "Downloaded": "Transferido",
+    "Missing": "Indisponível no repositório",
+    "NotDownloaded": "Não transferido, clique para transferir",
+    "StatusLocal": "{0} idiomas disponíveis, {1} transferidos. Clique em qualquer idioma para mudar; os que faltarem serão transferidos automaticamente.",
+    "StatusRemote": "{0} idiomas no repositório, {1} transferidos localmente. Clique em qualquer idioma para mudar; os que faltarem serão transferidos automaticamente.",
+    "Fetching": "A obter a lista de idiomas do GitHub...",
+    "FetchFailed": "Falha ao obter a lista de idiomas: {0}",
+    "FetchFailedHint": "Falha ao obter a lista de idiomas, verifique a rede e tente novamente",
+    "Fetched": "{0} idiomas obtidos do repositório",
+    "AlreadyDefault": "Já está a seguir o sistema",
+    "SwitchedDefault": "Alterado para seguir o sistema (chinês simplificado)",
+    "Downloading": "A transferir o pacote de idioma {0}...",
+    "DownloadFailed": "Falha ao transferir o pacote de idioma {0}: {1}",
+    "DownloadFailedHint": "Falha ao transferir o pacote de idioma {0}",
+    "Switched": "Idioma alterado: {0}"
+  }
+}

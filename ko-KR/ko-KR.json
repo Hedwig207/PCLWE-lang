@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "다운로드",
+    "Link": "멀티플레이",
+    "Setup": "설정",
+    "Other": "더 보기"
+  },
+  "Other": {
+    "Language": "언어",
+    "Help": "도움말",
+    "About": "정보 및 크레딧",
+    "Test": "도구 모음",
+    "BugReport": "버그 신고",
+    "Vote": "신규 기능 투표",
+    "Jukebox": "주크박스 편집",
+    "Memorial": "추모관",
+    "MemoryWall": "추억의 벽"
+  },
+  "Language": {
+    "Title": "언어",
+    "List": "사용 가능한 언어",
+    "Intro": "런처에서 사용할 언어를 선택하세요.",
+    "IntroDetail": "언어 팩은 GitHub 저장소에 있으며 처음 사용할 때 다운로드해야 합니다.\n다국어 시스템 사용 여부는 setup.ini의 LangEnabled 항목으로 결정됩니다.",
+    "FollowSystem": "시스템 설정 따르기",
+    "Refresh": "언어 팩 새로 고침",
+    "Current": "현재 언어",
+    "FollowSystemName": "중국어 간체(시스템 설정 따르기)",
+    "InUse": "사용 중",
+    "Downloaded": "다운로드됨",
+    "Missing": "저장소에 없음",
+    "NotDownloaded": "다운로드되지 않음, 클릭하여 다운로드",
+    "StatusLocal": "총 {0}개 언어 중 {1}개를 다운로드했습니다. 아무 언어나 클릭하면 전환되며, 없는 팩은 자동으로 다운로드됩니다.",
+    "StatusRemote": "저장소에 {0}개 언어가 있으며 로컬에 {1}개를 다운로드했습니다. 아무 언어나 클릭하면 전환되며, 없는 팩은 자동으로 다운로드됩니다.",
+    "Fetching": "GitHub에서 언어 목록을 가져오는 중……",
+    "FetchFailed": "언어 목록을 가져오지 못했습니다: {0}",
+    "FetchFailedHint": "언어 목록을 가져오지 못했습니다. 네트워크를 확인한 후 다시 시도하세요",
+    "Fetched": "저장소에서 {0}개 언어를 가져왔습니다",
+    "AlreadyDefault": "이미 시스템 설정을 따르고 있습니다",
+    "SwitchedDefault": "시스템 설정 따르기(중국어 간체)로 전환했습니다",
+    "Downloading": "{0} 언어 팩을 다운로드하는 중……",
+    "DownloadFailed": "{0} 언어 팩 다운로드 실패: {1}",
+    "DownloadFailedHint": "{0} 언어 팩 다운로드 실패",
+    "Switched": "언어를 전환했습니다: {0}"
+  }
+}

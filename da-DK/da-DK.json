@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Download",
+    "Link": "Flerspiller",
+    "Setup": "Indstillinger",
+    "Other": "Mere"
+  },
+  "Other": {
+    "Language": "Sprog",
+    "Help": "Hjælp",
+    "About": "Om og tak",
+    "Test": "Værktøjskasse",
+    "BugReport": "Rapportér fejl",
+    "Vote": "Stem på funktioner",
+    "Jukebox": "Jukebox-editor",
+    "Memorial": "Mindesmærke",
+    "MemoryWall": "Erindringens væg"
+  },
+  "Language": {
+    "Title": "Sprog",
+    "List": "Tilgængelige sprog",
+    "Intro": "Vælg det sprog, starteren bruger.",
+    "IntroDetail": "Sprogpakker findes i et GitHub-lager og skal downloades første gang, de bruges.\nOm flersprogssystemet er aktiveret, styres af posten LangEnabled i setup.ini.",
+    "FollowSystem": "Følg systemet",
+    "Refresh": "Opdater pakker",
+    "Current": "Aktuelt sprog",
+    "FollowSystemName": "Forenklet kinesisk (følg systemet)",
+    "InUse": "I brug",
+    "Downloaded": "Downloadet",
+    "Missing": "Findes ikke i lageret",
+    "NotDownloaded": "Ikke downloadet, klik for at downloade",
+    "StatusLocal": "{0} sprog tilgængelige, {1} downloadet. Klik på et vilkårligt sprog for at skifte; manglende pakker downloades automatisk.",
+    "StatusRemote": "{0} sprog i lageret, {1} downloadet lokalt. Klik på et vilkårligt sprog for at skifte; manglende pakker downloades automatisk.",
+    "Fetching": "Henter sproglisten fra GitHub...",
+    "FetchFailed": "Kunne ikke hente sproglisten: {0}",
+    "FetchFailedHint": "Kunne ikke hente sproglisten, tjek netværket, og prøv igen",
+    "Fetched": "Hentede {0} sprog fra lageret",
+    "AlreadyDefault": "Du følger allerede systemet",
+    "SwitchedDefault": "Skiftede til følg systemet (forenklet kinesisk)",
+    "Downloading": "Downloader sprogpakken {0}...",
+    "DownloadFailed": "Kunne ikke downloade sprogpakken {0}: {1}",
+    "DownloadFailedHint": "Kunne ikke downloade sprogpakken {0}",
+    "Switched": "Sprog skiftet: {0}"
+  }
+}

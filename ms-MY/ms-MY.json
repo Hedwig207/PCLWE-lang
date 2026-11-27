@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Muat Turun",
+    "Link": "Berbilang Pemain",
+    "Setup": "Tetapan",
+    "Other": "Lain-lain"
+  },
+  "Other": {
+    "Language": "Bahasa",
+    "Help": "Bantuan",
+    "About": "Perihal & Kredit",
+    "Test": "Kotak Alat",
+    "BugReport": "Laporkan Pepijat",
+    "Vote": "Undian Ciri Baharu",
+    "Jukebox": "Penyunting Jukebox",
+    "Memorial": "Memorial",
+    "MemoryWall": "Dinding Kenangan"
+  },
+  "Language": {
+    "Title": "Bahasa",
+    "List": "Bahasa Tersedia",
+    "Intro": "Pilih bahasa yang digunakan oleh pelancar.",
+    "IntroDetail": "Pakej bahasa dihoskan dalam repositori GitHub dan perlu dimuat turun kali pertama digunakan.\nSama ada sistem berbilang bahasa didayakan dikawal oleh entri LangEnabled dalam setup.ini.",
+    "FollowSystem": "Ikut Sistem",
+    "Refresh": "Muat Semula Pakej",
+    "Current": "Bahasa Semasa",
+    "FollowSystemName": "Cina Ringkas (Ikut Sistem)",
+    "InUse": "Sedang Digunakan",
+    "Downloaded": "Telah Dimuat Turun",
+    "Missing": "Tiada dalam Repositori",
+    "NotDownloaded": "Belum dimuat turun, klik untuk muat turun",
+    "StatusLocal": "{0} bahasa tersedia, {1} telah dimuat turun. Klik mana-mana bahasa untuk bertukar; pakej yang tiada akan dimuat turun secara automatik.",
+    "StatusRemote": "{0} bahasa dalam repositori, {1} dimuat turun secara setempat. Klik mana-mana bahasa untuk bertukar; pakej yang tiada akan dimuat turun secara automatik.",
+    "Fetching": "Mengambil senarai bahasa daripada GitHub...",
+    "FetchFailed": "Gagal mengambil senarai bahasa: {0}",
+    "FetchFailedHint": "Gagal mengambil senarai bahasa, semak rangkaian dan cuba lagi",
+    "Fetched": "{0} bahasa diambil daripada repositori",
+    "AlreadyDefault": "Anda sudah mengikut sistem",
+    "SwitchedDefault": "Bertukar kepada Ikut Sistem (Cina Ringkas)",
+    "Downloading": "Memuat turun pakej bahasa {0}...",
+    "DownloadFailed": "Gagal memuat turun pakej bahasa {0}: {1}",
+    "DownloadFailedHint": "Gagal memuat turun pakej bahasa {0}",
+    "Switched": "Bahasa ditukar: {0}"
+  }
+}

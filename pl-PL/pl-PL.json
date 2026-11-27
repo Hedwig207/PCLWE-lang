@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Pobierz",
+    "Link": "Wieloosobowy",
+    "Setup": "Ustawienia",
+    "Other": "Więcej"
+  },
+  "Other": {
+    "Language": "Język",
+    "Help": "Pomoc",
+    "About": "Informacje i podziękowania",
+    "Test": "Skrzynka narzędzi",
+    "BugReport": "Zgłoś błąd",
+    "Vote": "Głosowanie na funkcje",
+    "Jukebox": "Edytor szafy grającej",
+    "Memorial": "Miejsce pamięci",
+    "MemoryWall": "Ściana wspomnień"
+  },
+  "Language": {
+    "Title": "Język",
+    "List": "Dostępne języki",
+    "Intro": "Wybierz język używany przez launcher.",
+    "IntroDetail": "Pakiety językowe są hostowane w repozytorium GitHub i trzeba je pobrać przy pierwszym użyciu.\nO włączeniu systemu wielojęzycznego decyduje wpis LangEnabled w setup.ini.",
+    "FollowSystem": "Użyj języka systemu",
+    "Refresh": "Odśwież pakiety",
+    "Current": "Obecny język",
+    "FollowSystemName": "Chiński uproszczony (język systemu)",
+    "InUse": "W użyciu",
+    "Downloaded": "Pobrano",
+    "Missing": "Niedostępny w repozytorium",
+    "NotDownloaded": "Nie pobrano, kliknij, aby pobrać",
+    "StatusLocal": "Dostępnych języków: {0}, pobrano: {1}. Kliknij dowolny język, aby przełączyć; brakujące pakiety zostaną pobrane automatycznie.",
+    "StatusRemote": "W repozytorium: {0} języków, pobrano lokalnie: {1}. Kliknij dowolny język, aby przełączyć; brakujące pakiety zostaną pobrane automatycznie.",
+    "Fetching": "Pobieranie listy języków z GitHub...",
+    "FetchFailed": "Nie udało się pobrać listy języków: {0}",
+    "FetchFailedHint": "Nie udało się pobrać listy języków, sprawdź sieć i spróbuj ponownie",
+    "Fetched": "Pobrano {0} języków z repozytorium",
+    "AlreadyDefault": "Już używasz języka systemu",
+    "SwitchedDefault": "Przełączono na język systemu (chiński uproszczony)",
+    "Downloading": "Pobieranie pakietu językowego {0}...",
+    "DownloadFailed": "Nie udało się pobrać pakietu językowego {0}: {1}",
+    "DownloadFailedHint": "Nie udało się pobrać pakietu językowego {0}",
+    "Switched": "Zmieniono język: {0}"
+  }
+}

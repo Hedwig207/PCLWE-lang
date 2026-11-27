@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Herunterladen",
+    "Link": "Mehrspieler",
+    "Setup": "Einstellungen",
+    "Other": "Mehr"
+  },
+  "Other": {
+    "Language": "Sprache",
+    "Help": "Hilfe",
+    "About": "Über & Danksagung",
+    "Test": "Werkzeugkasten",
+    "BugReport": "Fehler melden",
+    "Vote": "Funktionsabstimmung",
+    "Jukebox": "Jukebox-Editor",
+    "Memorial": "Gedenkstätte",
+    "MemoryWall": "Erinnerungswand"
+  },
+  "Language": {
+    "Title": "Sprache",
+    "List": "Verfügbare Sprachen",
+    "Intro": "Wähle die Sprache für den Launcher.",
+    "IntroDetail": "Sprachpakete werden in einem GitHub-Repository gehostet und müssen beim ersten Verwenden heruntergeladen werden.\nOb das Mehrsprachigkeitssystem aktiv ist, steuert der Eintrag LangEnabled in setup.ini.",
+    "FollowSystem": "System folgen",
+    "Refresh": "Pakete aktualisieren",
+    "Current": "Aktuelle Sprache",
+    "FollowSystemName": "Vereinfachtes Chinesisch (System folgen)",
+    "InUse": "Wird verwendet",
+    "Downloaded": "Heruntergeladen",
+    "Missing": "Im Repository nicht verfügbar",
+    "NotDownloaded": "Nicht heruntergeladen, zum Herunterladen klicken",
+    "StatusLocal": "{0} Sprachen verfügbar, {1} heruntergeladen. Klicke auf eine Sprache zum Wechseln; fehlende Pakete werden automatisch heruntergeladen.",
+    "StatusRemote": "{0} Sprachen im Repository, {1} lokal heruntergeladen. Klicke auf eine Sprache zum Wechseln; fehlende Pakete werden automatisch heruntergeladen.",
+    "Fetching": "Sprachliste wird von GitHub abgerufen...",
+    "FetchFailed": "Sprachliste konnte nicht abgerufen werden: {0}",
+    "FetchFailedHint": "Sprachliste konnte nicht abgerufen werden, bitte Netzwerk prüfen und erneut versuchen",
+    "Fetched": "{0} Sprachen aus dem Repository abgerufen",
+    "AlreadyDefault": "Das System wird bereits verwendet",
+    "SwitchedDefault": "Auf System folgen umgestellt (vereinfachtes Chinesisch)",
+    "Downloading": "Sprachpaket {0} wird heruntergeladen...",
+    "DownloadFailed": "Sprachpaket {0} konnte nicht heruntergeladen werden: {1}",
+    "DownloadFailedHint": "Sprachpaket {0} konnte nicht heruntergeladen werden",
+    "Switched": "Sprache gewechselt: {0}"
+  }
+}

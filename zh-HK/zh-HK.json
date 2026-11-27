@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "下載",
+    "Link": "連線遊戲",
+    "Setup": "設定",
+    "Other": "更多"
+  },
+  "Other": {
+    "Language": "語言",
+    "Help": "說明",
+    "About": "關於與鳴謝",
+    "Test": "百寶箱",
+    "BugReport": "Bug 回報",
+    "Vote": "新功能投票",
+    "Jukebox": "唱片編輯",
+    "Memorial": "紀念碑",
+    "MemoryWall": "記憶長廊"
+  },
+  "Language": {
+    "Title": "語言",
+    "List": "可選語言",
+    "Intro": "選擇啟動器使用的語言。",
+    "IntroDetail": "語言包來自 GitHub 儲存庫，首次使用某種語言時需要先連線下載。\n是否啟用多語言系統由 setup.ini 中的 LangEnabled 一項決定。",
+    "FollowSystem": "跟隨系統",
+    "Refresh": "重新整理語言包",
+    "Current": "目前語言",
+    "FollowSystemName": "簡體中文（跟隨系統）",
+    "InUse": "使用中",
+    "Downloaded": "已下載",
+    "Missing": "儲存庫中暫無該語言",
+    "NotDownloaded": "未下載，點擊下載",
+    "StatusLocal": "共 {0} 種語言，已下載 {1} 種。點擊任意語言即可切換，未下載的會先自動下載。",
+    "StatusRemote": "儲存庫中共有 {0} 種語言，本機已下載 {1} 種。點擊任意語言即可切換，未下載的會先自動下載。",
+    "Fetching": "正在從 GitHub 取得語言清單……",
+    "FetchFailed": "取得語言清單失敗：{0}",
+    "FetchFailedHint": "取得語言清單失敗，請檢查網路後重試",
+    "Fetched": "已從儲存庫取得 {0} 種語言",
+    "AlreadyDefault": "目前已經是跟隨系統",
+    "SwitchedDefault": "已切換為跟隨系統（簡體中文）",
+    "Downloading": "正在下載 {0} 語言包……",
+    "DownloadFailed": "下載 {0} 語言包失敗：{1}",
+    "DownloadFailedHint": "下載 {0} 語言包失敗",
+    "Switched": "已切換語言：{0}"
+  }
+}

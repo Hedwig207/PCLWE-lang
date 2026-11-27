@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Unduh",
+    "Link": "Multipemain",
+    "Setup": "Pengaturan",
+    "Other": "Lainnya"
+  },
+  "Other": {
+    "Language": "Bahasa",
+    "Help": "Bantuan",
+    "About": "Tentang & Kredit",
+    "Test": "Kotak Perkakas",
+    "BugReport": "Laporkan Bug",
+    "Vote": "Voting Fitur Baru",
+    "Jukebox": "Editor Jukebox",
+    "Memorial": "Memorial",
+    "MemoryWall": "Dinding Kenangan"
+  },
+  "Language": {
+    "Title": "Bahasa",
+    "List": "Bahasa Tersedia",
+    "Intro": "Pilih bahasa yang digunakan peluncur.",
+    "IntroDetail": "Paket bahasa dihosting di repositori GitHub dan harus diunduh saat pertama kali digunakan.\nApakah sistem multibahasa aktif dikendalikan oleh entri LangEnabled di setup.ini.",
+    "FollowSystem": "Ikuti Sistem",
+    "Refresh": "Segarkan Paket",
+    "Current": "Bahasa Saat Ini",
+    "FollowSystemName": "Tionghoa Sederhana (Ikuti Sistem)",
+    "InUse": "Sedang Digunakan",
+    "Downloaded": "Sudah Diunduh",
+    "Missing": "Tidak Tersedia di Repositori",
+    "NotDownloaded": "Belum diunduh, klik untuk mengunduh",
+    "StatusLocal": "{0} bahasa tersedia, {1} sudah diunduh. Klik bahasa mana pun untuk beralih; paket yang belum ada akan diunduh otomatis.",
+    "StatusRemote": "{0} bahasa di repositori, {1} diunduh secara lokal. Klik bahasa mana pun untuk beralih; paket yang belum ada akan diunduh otomatis.",
+    "Fetching": "Mengambil daftar bahasa dari GitHub...",
+    "FetchFailed": "Gagal mengambil daftar bahasa: {0}",
+    "FetchFailedHint": "Gagal mengambil daftar bahasa, periksa jaringan lalu coba lagi",
+    "Fetched": "Berhasil mengambil {0} bahasa dari repositori",
+    "AlreadyDefault": "Anda sudah mengikuti sistem",
+    "SwitchedDefault": "Beralih ke Ikuti Sistem (Tionghoa Sederhana)",
+    "Downloading": "Mengunduh paket bahasa {0}...",
+    "DownloadFailed": "Gagal mengunduh paket bahasa {0}: {1}",
+    "DownloadFailedHint": "Gagal mengunduh paket bahasa {0}",
+    "Switched": "Bahasa dialihkan: {0}"
+  }
+}

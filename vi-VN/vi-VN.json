@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Tải xuống",
+    "Link": "Nhiều người chơi",
+    "Setup": "Cài đặt",
+    "Other": "Khác"
+  },
+  "Other": {
+    "Language": "Ngôn ngữ",
+    "Help": "Trợ giúp",
+    "About": "Giới thiệu & Ghi công",
+    "Test": "Hộp công cụ",
+    "BugReport": "Báo lỗi",
+    "Vote": "Bình chọn tính năng",
+    "Jukebox": "Trình chỉnh sửa Jukebox",
+    "Memorial": "Đài tưởng niệm",
+    "MemoryWall": "Bức tường ký ức"
+  },
+  "Language": {
+    "Title": "Ngôn ngữ",
+    "List": "Ngôn ngữ khả dụng",
+    "Intro": "Chọn ngôn ngữ cho trình khởi chạy.",
+    "IntroDetail": "Các gói ngôn ngữ được lưu trữ trong kho GitHub và cần tải xuống trong lần sử dụng đầu tiên.\nViệc bật hệ thống đa ngôn ngữ do mục LangEnabled trong setup.ini quyết định.",
+    "FollowSystem": "Theo hệ thống",
+    "Refresh": "Làm mới gói",
+    "Current": "Ngôn ngữ hiện tại",
+    "FollowSystemName": "Tiếng Trung giản thể (theo hệ thống)",
+    "InUse": "Đang dùng",
+    "Downloaded": "Đã tải xuống",
+    "Missing": "Không có trong kho",
+    "NotDownloaded": "Chưa tải xuống, nhấn để tải",
+    "StatusLocal": "Có {0} ngôn ngữ, đã tải {1}. Nhấn vào bất kỳ ngôn ngữ nào để chuyển; gói còn thiếu sẽ tự động tải xuống.",
+    "StatusRemote": "Kho có {0} ngôn ngữ, đã tải cục bộ {1}. Nhấn vào bất kỳ ngôn ngữ nào để chuyển; gói còn thiếu sẽ tự động tải xuống.",
+    "Fetching": "Đang lấy danh sách ngôn ngữ từ GitHub...",
+    "FetchFailed": "Không lấy được danh sách ngôn ngữ: {0}",
+    "FetchFailedHint": "Không lấy được danh sách ngôn ngữ, hãy kiểm tra mạng và thử lại",
+    "Fetched": "Đã lấy {0} ngôn ngữ từ kho",
+    "AlreadyDefault": "Bạn đang theo hệ thống rồi",
+    "SwitchedDefault": "Đã chuyển sang theo hệ thống (tiếng Trung giản thể)",
+    "Downloading": "Đang tải gói ngôn ngữ {0}...",
+    "DownloadFailed": "Tải gói ngôn ngữ {0} thất bại: {1}",
+    "DownloadFailedHint": "Tải gói ngôn ngữ {0} thất bại",
+    "Switched": "Đã đổi ngôn ngữ: {0}"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Hämta",
+    "Link": "Flerspelarläge",
+    "Setup": "Inställningar",
+    "Other": "Mer"
+  },
+  "Other": {
+    "Language": "Språk",
+    "Help": "Hjälp",
+    "About": "Om och tack",
+    "Test": "Verktygslåda",
+    "BugReport": "Rapportera fel",
+    "Vote": "Rösta på funktioner",
+    "Jukebox": "Jukebox-redigerare",
+    "Memorial": "Minnesmärke",
+    "MemoryWall": "Minnenas vägg"
+  },
+  "Language": {
+    "Title": "Språk",
+    "List": "Tillgängliga språk",
+    "Intro": "Välj språket som startprogrammet använder.",
+    "IntroDetail": "Språkpaket finns i ett GitHub-förråd och måste laddas ner första gången de används.\nOm flerspråkssystemet är aktiverat styrs av posten LangEnabled i setup.ini.",
+    "FollowSystem": "Följ systemet",
+    "Refresh": "Uppdatera paket",
+    "Current": "Aktuellt språk",
+    "FollowSystemName": "Förenklad kinesiska (följ systemet)",
+    "InUse": "Används",
+    "Downloaded": "Nedladdat",
+    "Missing": "Finns inte i förrådet",
+    "NotDownloaded": "Inte nedladdat, klicka för att ladda ner",
+    "StatusLocal": "{0} språk tillgängliga, {1} nedladdade. Klicka på valfritt språk för att byta; saknade paket laddas ner automatiskt.",
+    "StatusRemote": "{0} språk i förrådet, {1} nedladdade lokalt. Klicka på valfritt språk för att byta; saknade paket laddas ner automatiskt.",
+    "Fetching": "Hämtar språklistan från GitHub...",
+    "FetchFailed": "Det gick inte att hämta språklistan: {0}",
+    "FetchFailedHint": "Det gick inte att hämta språklistan, kontrollera nätverket och försök igen",
+    "Fetched": "Hämtade {0} språk från förrådet",
+    "AlreadyDefault": "Du följer redan systemet",
+    "SwitchedDefault": "Bytte till följ systemet (förenklad kinesiska)",
+    "Downloading": "Laddar ner språkpaketet {0}...",
+    "DownloadFailed": "Det gick inte att ladda ner språkpaketet {0}: {1}",
+    "DownloadFailedHint": "Det gick inte att ladda ner språkpaketet {0}",
+    "Switched": "Språk bytt: {0}"
+  }
+}

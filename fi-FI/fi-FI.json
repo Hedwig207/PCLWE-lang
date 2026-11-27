@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Lataa",
+    "Link": "Moninpeli",
+    "Setup": "Asetukset",
+    "Other": "Lisää"
+  },
+  "Other": {
+    "Language": "Kieli",
+    "Help": "Ohje",
+    "About": "Tietoja ja kiitokset",
+    "Test": "Työkalupakki",
+    "BugReport": "Ilmoita virheestä",
+    "Vote": "Äänestä uusia ominaisuuksia",
+    "Jukebox": "Jukebox-muokkain",
+    "Memorial": "Muistomerkki",
+    "MemoryWall": "Muistojen seinä"
+  },
+  "Language": {
+    "Title": "Kieli",
+    "List": "Saatavilla olevat kielet",
+    "Intro": "Valitse käynnistimen käyttämä kieli.",
+    "IntroDetail": "Kielipaketit sijaitsevat GitHub-varastossa ja ne on ladattava ensimmäisellä käyttökerralla.\nMonikielijärjestelmän käytöstä päättää setup.ini-tiedoston LangEnabled-merkintä.",
+    "FollowSystem": "Seuraa järjestelmää",
+    "Refresh": "Päivitä paketit",
+    "Current": "Nykyinen kieli",
+    "FollowSystemName": "Yksinkertaistettu kiina (seuraa järjestelmää)",
+    "InUse": "Käytössä",
+    "Downloaded": "Ladattu",
+    "Missing": "Ei varastossa",
+    "NotDownloaded": "Ei ladattu, napsauta ladataksesi",
+    "StatusLocal": "{0} kieltä saatavilla, {1} ladattu. Vaihda napsauttamalla mitä tahansa kieltä; puuttuvat paketit ladataan automaattisesti.",
+    "StatusRemote": "Varastossa {0} kieltä, paikallisesti ladattu {1}. Vaihda napsauttamalla mitä tahansa kieltä; puuttuvat paketit ladataan automaattisesti.",
+    "Fetching": "Haetaan kieliluetteloa GitHubista...",
+    "FetchFailed": "Kieliluettelon haku epäonnistui: {0}",
+    "FetchFailedHint": "Kieliluettelon haku epäonnistui, tarkista verkko ja yritä uudelleen",
+    "Fetched": "Varastosta haettiin {0} kieltä",
+    "AlreadyDefault": "Seuraat jo järjestelmää",
+    "SwitchedDefault": "Vaihdettu seuraamaan järjestelmää (yksinkertaistettu kiina)",
+    "Downloading": "Ladataan kielipakettia {0}...",
+    "DownloadFailed": "Kielipaketin {0} lataus epäonnistui: {1}",
+    "DownloadFailedHint": "Kielipaketin {0} lataus epäonnistui",
+    "Switched": "Kieli vaihdettu: {0}"
+  }
+}

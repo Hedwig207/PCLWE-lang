@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Downloaden",
+    "Link": "Meerspeler",
+    "Setup": "Instellingen",
+    "Other": "Meer"
+  },
+  "Other": {
+    "Language": "Taal",
+    "Help": "Help",
+    "About": "Over & Credits",
+    "Test": "Gereedschapskist",
+    "BugReport": "Bug melden",
+    "Vote": "Stem op nieuwe functies",
+    "Jukebox": "Jukebox-editor",
+    "Memorial": "Gedenkplaats",
+    "MemoryWall": "Herinneringsmuur"
+  },
+  "Language": {
+    "Title": "Taal",
+    "List": "Beschikbare talen",
+    "Intro": "Kies de taal die de launcher gebruikt.",
+    "IntroDetail": "Taalpakketten worden gehost in een GitHub-repository en moeten bij eerste gebruik worden gedownload.\nOf het meertalige systeem is ingeschakeld, wordt bepaald door de LangEnabled-vermelding in setup.ini.",
+    "FollowSystem": "Systeem volgen",
+    "Refresh": "Pakketten verversen",
+    "Current": "Huidige taal",
+    "FollowSystemName": "Vereenvoudigd Chinees (systeem volgen)",
+    "InUse": "In gebruik",
+    "Downloaded": "Gedownload",
+    "Missing": "Niet beschikbaar in repository",
+    "NotDownloaded": "Niet gedownload, klik om te downloaden",
+    "StatusLocal": "{0} talen beschikbaar, {1} gedownload. Klik op een taal om te wisselen; ontbrekende pakketten worden automatisch gedownload.",
+    "StatusRemote": "{0} talen in de repository, {1} lokaal gedownload. Klik op een taal om te wisselen; ontbrekende pakketten worden automatisch gedownload.",
+    "Fetching": "Talenlijst ophalen van GitHub...",
+    "FetchFailed": "Talenlijst ophalen mislukt: {0}",
+    "FetchFailedHint": "Talenlijst ophalen mislukt, controleer je netwerk en probeer het opnieuw",
+    "Fetched": "{0} talen uit de repository opgehaald",
+    "AlreadyDefault": "Je volgt al het systeem",
+    "SwitchedDefault": "Overgeschakeld naar systeem volgen (Vereenvoudigd Chinees)",
+    "Downloading": "Taalpakket {0} wordt gedownload...",
+    "DownloadFailed": "Taalpakket {0} downloaden mislukt: {1}",
+    "DownloadFailedHint": "Taalpakket {0} downloaden mislukt",
+    "Switched": "Taal gewijzigd: {0}"
+  }
+}

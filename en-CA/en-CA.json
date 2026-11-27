@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Download",
+    "Link": "Multiplayer",
+    "Setup": "Settings",
+    "Other": "More"
+  },
+  "Other": {
+    "Language": "Language",
+    "Help": "Help",
+    "About": "About & Credits",
+    "Test": "Toolbox",
+    "BugReport": "Bug Report",
+    "Vote": "Feature Vote",
+    "Jukebox": "Jukebox Editor",
+    "Memorial": "Memorial",
+    "MemoryWall": "Memory Wall"
+  },
+  "Language": {
+    "Title": "Language",
+    "List": "Available Languages",
+    "Intro": "Choose the language used by the launcher.",
+    "IntroDetail": "Language packs are hosted in a GitHub repository and must be downloaded the first time you use them.\nWhether the multilingual system is enabled is controlled by the LangEnabled entry in setup.ini.",
+    "FollowSystem": "Follow System",
+    "Refresh": "Refresh Packs",
+    "Current": "Current Language",
+    "FollowSystemName": "Simplified Chinese (Follow System)",
+    "InUse": "In Use",
+    "Downloaded": "Downloaded",
+    "Missing": "Not Available in Repository",
+    "NotDownloaded": "Not Downloaded, Click to Download",
+    "StatusLocal": "{0} languages available, {1} downloaded. Click any language to switch; missing packs are downloaded automatically.",
+    "StatusRemote": "{0} languages in the repository, {1} downloaded locally. Click any language to switch; missing packs are downloaded automatically.",
+    "Fetching": "Fetching language list from GitHub...",
+    "FetchFailed": "Failed to fetch language list: {0}",
+    "FetchFailedHint": "Failed to fetch the language list, please check your network and try again",
+    "Fetched": "Fetched {0} languages from the repository",
+    "AlreadyDefault": "Already following the system language",
+    "SwitchedDefault": "Switched to Follow System (Simplified Chinese)",
+    "Downloading": "Downloading the {0} language pack...",
+    "DownloadFailed": "Failed to download the {0} language pack: {1}",
+    "DownloadFailedHint": "Failed to download the {0} language pack",
+    "Switched": "Language switched: {0}"
+  }
+}

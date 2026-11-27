@@ -1,0 +1,45 @@
+{
+  "Title": {
+    "Download": "Descargar",
+    "Link": "Multijugador",
+    "Setup": "Ajustes",
+    "Other": "Más"
+  },
+  "Other": {
+    "Language": "Idioma",
+    "Help": "Ayuda",
+    "About": "Acerca de y créditos",
+    "Test": "Caja de herramientas",
+    "BugReport": "Informar de un error",
+    "Vote": "Votar por funciones",
+    "Jukebox": "Editor de tocadiscos",
+    "Memorial": "Memorial",
+    "MemoryWall": "Muro de recuerdos"
+  },
+  "Language": {
+    "Title": "Idioma",
+    "List": "Idiomas disponibles",
+    "Intro": "Elige el idioma que usará el launcher.",
+    "IntroDetail": "Los paquetes de idioma se alojan en un repositorio de GitHub y deben descargarse la primera vez que los uses.\nSi el sistema multilingüe está habilitado lo controla la entrada LangEnabled de setup.ini.",
+    "FollowSystem": "Seguir el sistema",
+    "Refresh": "Actualizar paquetes",
+    "Current": "Idioma actual",
+    "FollowSystemName": "Chino simplificado (seguir el sistema)",
+    "InUse": "En uso",
+    "Downloaded": "Descargado",
+    "Missing": "No disponible en el repositorio",
+    "NotDownloaded": "Sin descargar, haz clic para descargar",
+    "StatusLocal": "{0} idiomas disponibles, {1} descargados. Haz clic en cualquier idioma para cambiar; los que falten se descargarán automáticamente.",
+    "StatusRemote": "{0} idiomas en el repositorio, {1} descargados localmente. Haz clic en cualquier idioma para cambiar; los que falten se descargarán automáticamente.",
+    "Fetching": "Obteniendo la lista de idiomas de GitHub...",
+    "FetchFailed": "No se pudo obtener la lista de idiomas: {0}",
+    "FetchFailedHint": "No se pudo obtener la lista de idiomas; comprueba tu red e inténtalo de nuevo",
+    "Fetched": "Se obtuvieron {0} idiomas del repositorio",
+    "AlreadyDefault": "Ya estás siguiendo el sistema",
+    "SwitchedDefault": "Se cambió a seguir el sistema (chino simplificado)",
+    "Downloading": "Descargando el paquete de idioma {0}...",
+    "DownloadFailed": "No se pudo descargar el paquete de idioma {0}: {1}",
+    "DownloadFailedHint": "No se pudo descargar el paquete de idioma {0}",
+    "Switched": "Idioma cambiado: {0}"
+  }
+}
